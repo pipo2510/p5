@@ -1,0 +1,84 @@
+/* ตั้งค่าพื้นฐาน */
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #80deea); /* พื้นหลังสวยๆ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* สไตล์ Profile Card */
+.profile-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* ลูกเล่น: เงาดูมีมิติ */
+    width: 320px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out; /* ลูกเล่น: เตรียมสำหรับ Hover */
+}
+
+/* ลูกเล่น: Card ยกตัวขึ้นเมื่อเอาเมาส์ไปชี้ */
+.profile-card:hover {
+    transform: translateY(-5px); 
+}
+
+.profile-header {
+    margin-bottom: 20px;
+}
+
+/* สไตล์รูปโปรไฟล์ */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00bcd4; /* กรอบรูปสีสวย */
+    box-shadow: 0 0 0 8px rgba(0, 188, 212, 0.2); /* ลูกเล่น: เงาสะท้อนรอบกรอบ */
+}
+
+/* สไตล์ข้อความ */
+.name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 16px;
+    color: #00bcd4;
+    margin-bottom: 15px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* สไตล์ปุ่ม Social Links */
+.social-links {
+    display: flex;
+    justify-content: space-around;
+}
+
+.social-btn {
+    text-decoration: none;
+    background-color: #00bcd4;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background-color 0.3s, transform 0.2s; /* ลูกเล่น: การเปลี่ยนสีอย่างนุ่มนวล */
+}
+
+/* ลูกเล่น: ปุ่มเปลี่ยนสีและขยายเล็กน้อยเมื่อเอาเมาส์ไปชี้ */
+.social-btn:hover {
+    background-color: #00897b;
+    transform: scale(1.05); 
+}
